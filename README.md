@@ -17,37 +17,35 @@
 
 <br />
 
-I build **agent systems in Go & Rust** — production AIGC pipelines, open-source execution infrastructure, and the Sui / Walrus layer that gives agents wallets, memory, and tamper-evident audit trails.
+I build **governed agent systems in Go & Rust** — execution infrastructure that keeps autonomous workloads **bounded, audited, and explained** once they run unattended, plus the Sui / Walrus layer that gives agents wallets, memory, and tamper-evident audit trails.
 
-Most agent projects stop at the demo. I care about what comes after: how an autonomous workload gets **bounded, audited, and explained** once it runs unattended.
+🤝 **Open to** — conversations and collaboration around agent infrastructure, governed execution, and on-chain agents. Reach me by [email](mailto:jason_w96@163.com) or [X](https://twitter.com/dongowu1).
 
-🔭 **Now** — shipping the aigc-server agent pipeline (V1.0) · AgentOS audit / replay layer · Rust async internals
+🔭 **Now** — aigc-server agent pipeline (V1.0) · AgentOS audit / replay · Rust async internals
 
 ---
 
 ## 🚀 Featured work
 
-<details open>
-<summary><b>Go & Rust backends, agent systems you can operate</b></summary>
-<br />
-
 | Project | Stack | What it does |
 | --- | --- | --- |
-| **Production · agent systems** | | |
-| **aigc-server** <sub>production · private</sub> | `Go` `Eino` | AIGC video platform for a social app — controlled-autonomy generation pipeline: **the LLM proposes, the backend decides** (full walkthrough below) |
-| **Open source · agent infrastructure** | | |
 | [**agentos**](https://github.com/dongowu/agentos) | `Go` `Rust` | Self-hosted agent execution platform — task orchestration & lifecycle, local / NATS dual scheduling, audit & replay APIs, SSE telemetry, agent loop with tool calling |
 | [**sentinel-protocol**](https://github.com/dongowu/sentinel-protocol) | `Go` `Move` | Verifiable pre-execution security for OpenClaw agents — policy gate + multi-signal risk engine → ALLOW / REQUIRE_APPROVAL / BLOCK, decisions anchored to Sui as tamper-evident evidence |
-| **Open source · on-chain agents** | | |
 | [**sui-nexus**](https://github.com/dongowu/sui-nexus) | `Go` `Move` | Settlement infrastructure for the AI agent economy on Sui — HMAC + zkLogin auth, Move-enforced wallet policy (not middleware), Walrus-backed memory, PTB atomic execution. Sui Overflow 2026, live on testnet |
-| [**memwal**](https://github.com/dongowu/memwal) · [PyPI](https://pypi.org/project/memwal/) | `Python` `Move` | One import gives any AI agent persistent, cross-session, verifiable memory — Walrus storage + Sui on-chain references, framework-agnostic (`pip install memwal`) |
-| **Go / Rust tooling** | | |
-| [**git-ai-cli**](https://github.com/dongowu/git-ai-cli) · [npm](https://www.npmjs.com/package/@dongowu/git-ai-cli) | `Rust` | Branch-aware AI Git assistant — commit generation, Copilot guard, weekly digests. DeepSeek / Qwen / GLM / Moonshot / Ollama, fully local-first |
-| **ai-tracker** <sub>private</sub> | `Rust` | Observability for AI coding agents — sessions, streaks and tool / model usage across Claude Code, Codex, Cursor |
-| **alpha-research-agent** <sub>private</sub> | `Go` | Crypto research agent — aggregates market, on-chain and DEX data into briefing / deep-dive / long-form outputs |
-| **release-pilot** <sub>private</sub> | `Go` `TypeScript` | GitHub Release notification bot — subscribe to repos, filter by rules, render templates, push to channels |
 
-<sub>Also: [**EcoPilot**](https://github.com/dongowu/EcoPilot) `Python` — sustainable CI/CD agent for GitLab Duo · **MyNote** — agent-development knowledge base (private) · the rest in the [full repository list](https://github.com/dongowu?tab=repositories).</sub>
+<details>
+<summary><b>More projects — production, tooling & experiments</b></summary>
+<br />
+
+- **aigc-server** <sub>production · private</sub> `Go` `Eino` — AIGC video platform for a social app; controlled-autonomy generation pipeline: **the LLM proposes, the backend decides** (full walkthrough below)
+- [**memwal**](https://github.com/dongowu/memwal) · [PyPI](https://pypi.org/project/memwal/) `Python` `Move` — one import gives any AI agent persistent, cross-session, verifiable memory (Walrus + Sui, framework-agnostic)
+- [**git-ai-cli**](https://github.com/dongowu/git-ai-cli) · [npm](https://www.npmjs.com/package/@dongowu/git-ai-cli) `Rust` — branch-aware AI Git assistant, fully local-first (DeepSeek / Qwen / GLM / Moonshot / Ollama)
+- **ai-tracker** <sub>private</sub> `Rust` — observability for AI coding agents across Claude Code, Codex, Cursor
+- **alpha-research-agent** <sub>private</sub> `Go` — crypto research agent: market, on-chain and DEX data → briefings
+- **release-pilot** <sub>private</sub> `Go` `TypeScript` — GitHub Release notification bot with rule-based filtering
+- [**EcoPilot**](https://github.com/dongowu/EcoPilot) `Python` — sustainable CI/CD agent for GitLab Duo · **MyNote** — agent-development knowledge base (private)
+
+<sub>Full list: [all repositories](https://github.com/dongowu?tab=repositories).</sub>
 
 </details>
 
